@@ -8,6 +8,10 @@ import { Routes, Route } from 'react-router-dom';
 import DetalleAlojamiento from './components/Detalle/DetalleAlojamiento';
 import Reserva from "./pages/Reserva";
 import HistorialReservas from "./pages/HistorialReservas";
+import Login from "./pages/Login";
+import Registro from "./pages/Registro";
+import Perfil from "./pages/Perfil";
+import Valoracion from "./pages/Valoracion";
 
 
 const BASE_URL = 'http://localhost:3000';
@@ -94,6 +98,11 @@ const porCiudad = filtros.ciudad ?
       <Route path="/alojamiento/:id" element={<DetalleAlojamiento />} />
       <Route path="/reserva/:id" element={<Reserva />} />
       <Route path="/mis-reservas" element={<HistorialReservas />} />
+      <Route path="/alojamiento/:id" element={<DetalleAlojamiento />} />
+      <Route path="/login" element={<Login />} />
+      <Route path="/registro" element={<Registro />} />
+      <Route path="/perfil" element={<Perfil />} />
+      <Route path="/valoracion/:idReserva" element={<Valoracion />} />
     </Routes>
     <Footerbar />
   </div>
