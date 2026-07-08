@@ -6,6 +6,8 @@ import Categorybar from './components/Categorybar';
 import Footerbar from './components/Footerbar';
 import { Routes, Route } from 'react-router-dom';
 import DetalleAlojamiento from './components/Detalle/DetalleAlojamiento';
+import Reserva from "./pages/Reserva";
+import HistorialReservas from "./pages/HistorialReservas";
 
 
 const BASE_URL = 'http://localhost:3000';
@@ -90,6 +92,8 @@ const porCiudad = filtros.ciudad ?
         </>
       } />
       <Route path="/alojamiento/:id" element={<DetalleAlojamiento />} />
+      <Route path="/reserva/:id" element={<Reserva />} />
+      <Route path="/mis-reservas" element={<HistorialReservas />} />
     </Routes>
     <Footerbar />
   </div>
